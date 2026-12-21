@@ -1,0 +1,10 @@
+{
+	"apiVersion": 1,
+	"id": "lh-net-fix",
+	"name": "网络稳定性修复",
+	"version": "1.0.0",
+	"minAppVersion": "0.9.0",
+	"description": "修复模型请求偶发 connect timeout：加长连接超时并自动重试。",
+	"author": "lh-net-fix contributors",
+	"backend": "backend.cjs"
+}
